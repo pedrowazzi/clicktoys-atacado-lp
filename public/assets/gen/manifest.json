@@ -1,0 +1,235 @@
+{
+  "files": [
+    {
+      "name": "box-burst.webp",
+      "path": "/assets/gen/box-burst.webp",
+      "transparent": false,
+      "width": 1254,
+      "height": 1254,
+      "prompt": "Open wholesale cardboard box with fidget toys bursting out, blue gradient background, sparkles and confetti."
+    },
+    {
+      "name": "confetti.png",
+      "path": "/assets/gen/confetti.png",
+      "transparent": true,
+      "width": 1254,
+      "height": 1254,
+      "prompt": "Festive confetti burst in brand blues with yellow and green accents, intended transparent background."
+    },
+    {
+      "name": "founder.webp",
+      "path": "/assets/gen/founder.webp",
+      "transparent": false,
+      "width": 1122,
+      "height": 1402,
+      "prompt": "Professional brand portrait of the ClickToys presenter (owner-approved), based on Instagram frame man-frame-1, smiling, holding fidget toys, blue studio background."
+    },
+    {
+      "name": "hero-scene-mobile.webp",
+      "path": "/assets/gen/hero-scene-mobile.webp",
+      "transparent": false,
+      "width": 941,
+      "height": 1672,
+      "prompt": "Vertical 9:16 version of the toy-universe hero background, empty middle band for headline."
+    },
+    {
+      "name": "hero-scene.webp",
+      "path": "/assets/gen/hero-scene.webp",
+      "transparent": false,
+      "width": 1672,
+      "height": 941,
+      "prompt": "Dreamy immersive toy-universe 16:9 hero background, blue-dominant palette (#0067FC/#0050C8/#EEF4FF), floating 3D-printed fidget toys at the edges, empty center for headline."
+    },
+    {
+      "name": "sparkle-1.png",
+      "path": "/assets/gen/sparkle-1.png",
+      "transparent": true,
+      "width": 789,
+      "height": 823,
+      "prompt": "3D glossy four-point sparkle in vivid blue, transparent background (cropped from a sparkle sheet)."
+    },
+    {
+      "name": "sparkle-2.png",
+      "path": "/assets/gen/sparkle-2.png",
+      "transparent": true,
+      "width": 507,
+      "height": 522,
+      "prompt": "3D glossy four-point sparkle in light blue, transparent background (cropped from a sparkle sheet)."
+    },
+    {
+      "name": "sparkle-3.png",
+      "path": "/assets/gen/sparkle-3.png",
+      "transparent": true,
+      "width": 443,
+      "height": 459,
+      "prompt": "3D glossy four-point sparkle in yellow, transparent background (cropped from a sparkle sheet)."
+    },
+    {
+      "name": "store-shelf.webp",
+      "path": "/assets/gen/store-shelf.webp",
+      "transparent": false,
+      "width": 1536,
+      "height": 1024,
+      "prompt": "Cozy Brazilian toy shop interior, shelves packed with fidget toys, happy smiling shop owner arranging toys, blue accents, warm light."
+    },
+    {
+      "name": "toy-crazy-cube.png",
+      "path": "/assets/gen/toy-crazy-cube.png",
+      "transparent": true,
+      "width": 1254,
+      "height": 1254,
+      "prompt": "Premium 3D toy-commercial render of the real fidget toy (from the store product photo), isolated on a fully transparent background, centered, soft studio light, brand accent blue #0067FC."
+    },
+    {
+      "name": "toy-dragon-egg.png",
+      "path": "/assets/gen/toy-dragon-egg.png",
+      "transparent": true,
+      "width": 1254,
+      "height": 1254,
+      "prompt": "Premium 3D toy-commercial render of the real fidget toy (from the store product photo), isolated on a fully transparent background, centered, soft studio light, brand accent blue #0067FC."
+    },
+    {
+      "name": "toy-dragon.png",
+      "path": "/assets/gen/toy-dragon.png",
+      "transparent": true,
+      "width": 1254,
+      "height": 1254,
+      "prompt": "Premium 3D toy-commercial render of the real fidget toy (from the store product photo), isolated on a fully transparent background, centered, soft studio light, brand accent blue #0067FC."
+    },
+    {
+      "name": "toy-gear-sphere.png",
+      "path": "/assets/gen/toy-gear-sphere.png",
+      "transparent": true,
+      "width": 1254,
+      "height": 1254,
+      "prompt": "Premium 3D toy-commercial render of the real fidget toy (from the store product photo), isolated on a fully transparent background, centered, soft studio light, brand accent blue #0067FC."
+    },
+    {
+      "name": "toy-infinity-cube.png",
+      "path": "/assets/gen/toy-infinity-cube.png",
+      "transparent": true,
+      "width": 1254,
+      "height": 1254,
+      "prompt": "Premium 3D toy-commercial render of the real fidget toy (from the store product photo), isolated on a fully transparent background, centered, soft studio light, brand accent blue #0067FC."
+    },
+    {
+      "name": "toy-magic-wand.png",
+      "path": "/assets/gen/toy-magic-wand.png",
+      "transparent": true,
+      "width": 1254,
+      "height": 1254,
+      "prompt": "Premium 3D toy-commercial render of the real fidget toy (from the store product photo), isolated on a fully transparent background, centered, soft studio light, brand accent blue #0067FC."
+    },
+    {
+      "name": "toy-octopus.png",
+      "path": "/assets/gen/toy-octopus.png",
+      "transparent": true,
+      "width": 1254,
+      "height": 1254,
+      "prompt": "Premium 3D toy-commercial render of the real fidget toy (from the store product photo), isolated on a fully transparent background, centered, soft studio light, brand accent blue #0067FC."
+    },
+    {
+      "name": "toy-origami-cube.png",
+      "path": "/assets/gen/toy-origami-cube.png",
+      "transparent": true,
+      "width": 1254,
+      "height": 1254,
+      "prompt": "Premium 3D toy-commercial render of the real fidget toy (from the store product photo), isolated on a fully transparent background, centered, soft studio light, brand accent blue #0067FC."
+    },
+    {
+      "name": "toy-spinner-ball.png",
+      "path": "/assets/gen/toy-spinner-ball.png",
+      "transparent": true,
+      "width": 1254,
+      "height": 1254,
+      "prompt": "Premium 3D toy-commercial render of the real fidget toy (from the store product photo), isolated on a fully transparent background, centered, soft studio light, brand accent blue #0067FC."
+    },
+    {
+      "name": "toy-star-sensory.png",
+      "path": "/assets/gen/toy-star-sensory.png",
+      "transparent": true,
+      "width": 1254,
+      "height": 1254,
+      "prompt": "Premium 3D toy-commercial render of the real fidget toy (from the store product photo), isolated on a fully transparent background, centered, soft studio light, brand accent blue #0067FC."
+    },
+    {
+      "name": "toy-star10.png",
+      "path": "/assets/gen/toy-star10.png",
+      "transparent": true,
+      "width": 1254,
+      "height": 1254,
+      "prompt": "Premium 3D toy-commercial render of the real fidget toy (from the store product photo), isolated on a fully transparent background, centered, soft studio light, brand accent blue #0067FC."
+    },
+    {
+      "name": "toy-trex.png",
+      "path": "/assets/gen/toy-trex.png",
+      "transparent": true,
+      "width": 1254,
+      "height": 1254,
+      "prompt": "Premium 3D toy-commercial render of the real fidget toy (from the store product photo), isolated on a fully transparent background, centered, soft studio light, brand accent blue #0067FC."
+    },
+    {
+      "name": "hero-bg2.webp",
+      "path": "/assets/gen/hero-bg2.webp",
+      "transparent": false,
+      "width": 1672,
+      "height": 941,
+      "prompt": "Clean blue gradient hero background 16:9, subtle cloud/nebula only at corners",
+      "optimized": "/assets/opt/hero-bg2.webp"
+    },
+    {
+      "name": "hero-bg2-mobile.webp",
+      "path": "/assets/gen/hero-bg2-mobile.webp",
+      "transparent": false,
+      "width": 941,
+      "height": 1672,
+      "prompt": "Mobile 9:16 version of hero-bg2",
+      "optimized": "/assets/opt/hero-bg2-mobile.webp"
+    },
+    {
+      "name": "box-closed.png",
+      "path": "/assets/gen/box-closed.png",
+      "transparent": true,
+      "width": 1121,
+      "height": 1142,
+      "prompt": "Premium closed blue gift box with yellow ribbon, chroma-keyed from magenta",
+      "optimized": "/assets/opt/box-closed.webp"
+    },
+    {
+      "name": "box-open.png",
+      "path": "/assets/gen/box-open.png",
+      "transparent": true,
+      "width": 1109,
+      "height": 970,
+      "prompt": "Same box opened and empty, chroma-keyed",
+      "optimized": "/assets/opt/box-open.webp"
+    },
+    {
+      "name": "box-lid.png",
+      "path": "/assets/gen/box-lid.png",
+      "transparent": true,
+      "width": 1151,
+      "height": 757,
+      "prompt": "Box lid alone, tilted, chroma-keyed",
+      "optimized": "/assets/opt/box-lid.webp"
+    },
+    {
+      "name": "star-glow.png",
+      "path": "/assets/gen/star-glow.png",
+      "transparent": true,
+      "width": 686,
+      "height": 686,
+      "prompt": "Yellow/white sparkle star burst, alpha from luminance (black bg), 686px (screen capture)",
+      "optimized": "/assets/opt/star-glow.webp"
+    },
+    {
+      "name": "burst-ring.png",
+      "path": "/assets/gen/burst-ring.png",
+      "transparent": true,
+      "width": 670,
+      "height": 670,
+      "prompt": "White-yellow-blue shockwave ring, alpha from luminance, 670px (screen capture)",
+      "optimized": "/assets/opt/burst-ring.webp"
+    }
+  ]
+}

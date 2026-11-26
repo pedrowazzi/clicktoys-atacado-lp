@@ -1,0 +1,296 @@
+/* ---------- galeria: carrossel nativo ---------- */
+.gallery {
+  padding: clamp(48px, 8vw, 88px) 0 clamp(40px, 6vw, 72px);
+  overflow: hidden;
+}
+.gallery .gallery__head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+.gallery .gallery__titles {
+  min-width: 0;
+}
+.gallery .gallery__titles .sub {
+  margin-top: 8px;
+}
+.gallery__arrows {
+  display: none;
+  gap: 10px;
+  flex: 0 0 auto;
+}
+@media (hover: hover) and (pointer: fine), (min-width: 800px) {
+  .gallery__arrows {
+    display: flex;
+  }
+}
+.gallery__arrow {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 2px solid rgb(255 255 255 / 0.55);
+  background: rgb(255 255 255 / 0.12);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, opacity 0.2s, transform 0.2s;
+}
+.gallery__arrow:hover:not(:disabled) {
+  background: #fff;
+  color: var(--blue);
+  transform: scale(1.06);
+}
+.gallery__arrow:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.gallery__arrow:focus-visible {
+  outline: 3px solid var(--yellow);
+  outline-offset: 3px;
+}
+
+.gallery .gallery__scroller {
+  list-style: none;
+  margin: 0;
+  display: flex;
+  gap: 14px;
+  padding: 14px max(var(--gut), 4vw) 18px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: max(var(--gut), 4vw);
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-x pan-y;
+  scrollbar-width: none;
+  width: auto;
+}
+.gallery__scroller::-webkit-scrollbar {
+  display: none;
+}
+.gallery__scroller:focus-visible {
+  outline: 3px solid var(--yellow);
+  outline-offset: -3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .gallery .gallery__scroller {
+    scroll-behavior: auto;
+  }
+}
+.gallery .gcard-wrap {
+  flex: 0 0 auto;
+  width: 232px;
+  scroll-snap-align: start;
+}
+@media (min-width: 800px) {
+  .gallery .gallery__scroller {
+    gap: 18px;
+    padding-inline: max(var(--gut), calc((100vw - 1160px) / 2 + var(--gut)));
+    scroll-padding-inline: max(var(--gut), calc((100vw - 1160px) / 2 + var(--gut)));
+  }
+  .gallery .gcard-wrap {
+    width: 260px;
+  }
+}
+
+.gcard {
+  position: relative;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  color: var(--ink);
+  border-radius: 16px;
+  padding: 10px 10px 12px;
+  box-shadow: 0 10px 26px rgb(0 20 80 / 0.28);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+/* durante o scroll vertical da página: sem hover/pointer nos cards e iframes (evita jank e iframe engolir a roda) */
+html.is-scrolling .gcard,
+html.is-scrolling .social .reel iframe {
+  pointer-events: none;
+}
+@media (hover: hover) and (pointer: fine) {
+  html:not(.is-scrolling) .gcard:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 34px rgb(0 20 80 / 0.36);
+  }
+}
+.gcard--kit {
+  box-shadow: 0 0 0 3px var(--yellow), 0 10px 26px rgb(0 20 80 / 0.28);
+}
+.gcard__badge {
+  position: absolute;
+  top: -9px;
+  right: 12px;
+  z-index: 2;
+  background: var(--yellow);
+  color: var(--ink);
+  font-size: 0.68rem;
+  font-weight: 800;
+  padding: 3px 9px;
+  border-radius: 99px;
+}
+.gcard__media {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  display: grid;
+  place-items: center;
+  padding: 10%;
+  border-radius: 12px;
+  background: linear-gradient(160deg, #eef4ff, #fff);
+  overflow: hidden;
+}
+.gcard__media .gcard__img,
+.gcard__media .toy {
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 0;
+}
+.gcard__media .toy--blob {
+  width: 70%;
+  height: 70%;
+}
+.gcard__ill {
+  position: absolute;
+  right: 6px;
+  bottom: 6px;
+  font-size: 0.58rem;
+  font-weight: 600;
+  color: var(--muted);
+  background: rgb(255 255 255 / 0.9);
+  padding: 2px 6px;
+  border-radius: 6px;
+}
+.gcard__name {
+  font-size: 0.92rem;
+  line-height: 1.25;
+  margin: 10px 2px 8px;
+  color: var(--blue-dark);
+  min-height: 2.5em;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.gcard__tbl {
+  margin: auto 0 10px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border: 1px solid #e3ecfb;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+}
+.gcard__tbl > div {
+  padding: 6px 2px;
+  background: #f7faff;
+}
+.gcard__tbl > div + div {
+  border-left: 1px solid #e3ecfb;
+}
+.gcard__tbl dt {
+  font-size: 0.55rem;
+  line-height: 1.15;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--muted);
+  min-height: 2.3em;
+  display: grid;
+  place-items: center;
+}
+.gcard__tbl dd {
+  margin: 2px 0 0;
+  font-weight: 800;
+  font-size: 0.82rem;
+  white-space: nowrap;
+}
+.gcard__tbl .m dd {
+  color: var(--wa-dark);
+}
+.gcard__cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--blue);
+  text-decoration: none;
+  padding: 7px 8px;
+  border-radius: 9px;
+  background: var(--soft);
+  transition: background 0.2s;
+}
+.gcard__cta:hover {
+  background: var(--pale);
+}
+.gcard__cta:focus-visible {
+  outline: 3px solid var(--blue-deep);
+  outline-offset: 2px;
+}
+
+.gallery .gallery__bar {
+  position: relative;
+  left: auto;
+  right: auto;
+  bottom: auto;
+  height: 4px;
+  max-width: 320px;
+  margin: 8px auto 0;
+  border-radius: 9px;
+  background: rgb(255 255 255 / 0.25);
+  overflow: hidden;
+}
+.gallery .gallery__bar i {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 30%;
+  height: auto;
+  border-radius: 9px;
+  background: var(--yellow);
+}
+.gallery__cta {
+  margin-top: 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+}
+.gallery__cta p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: #dbe8ff;
+  max-width: 34ch;
+}
+
+/* ---------- loja: foto real, sem brinquedos flutuantes ---------- */
+.store .store__img {
+  aspect-ratio: 4 / 3;
+  border-radius: 16px;
+  background: #e9eef7;
+  box-shadow: 0 14px 34px rgb(10 30 80 / 0.16);
+  overflow: hidden;
+}
+.store .store__photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: none;
+  border-radius: 16px;
+}
+@media (min-width: 900px) {
+  .store .store__img {
+    aspect-ratio: 1;
+  }
+}

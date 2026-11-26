@@ -1,0 +1,391 @@
+/* polish.css — carregado por último. Botões calmos, centralização, ritmo vertical, foto bastidores. */
+:root {
+  --sec-pad: clamp(56px, 8vw, 96px);
+}
+@media (max-width: 720px) {
+  :root {
+    --sec-pad: 48px;
+  }
+}
+
+/* ---------- 1. botões: interação calma ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 8px;
+  will-change: auto;
+  transform: translateY(0);
+  transition: transform 180ms ease, box-shadow 180ms ease, background-color 180ms ease, filter 180ms ease;
+}
+.btn .btn__label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-align: center;
+}
+@media (hover: hover) {
+  .btn:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.06);
+    box-shadow: 0 12px 30px rgb(0 40 120 / 0.3);
+  }
+  .btn--wa:hover {
+    background: var(--wa-dark);
+    box-shadow: 0 12px 32px rgb(31 170 89 / 0.55);
+  }
+  .btn--ghost:hover {
+    box-shadow: inset 0 0 0 2px var(--blue), 0 8px 20px rgb(0 40 120 / 0.15);
+  }
+}
+.btn:active {
+  transform: scale(0.98) translateY(0);
+  transition-duration: 100ms;
+  filter: none;
+}
+/* brilho sutil: uma única passada ao passar o mouse, sem loop */
+.btn .btn__shine {
+  animation: none;
+  left: -60%;
+  opacity: 0.6;
+  transition: none;
+}
+@media (hover: hover) {
+  .btn:hover .btn__shine {
+    left: 130%;
+    transition: left 700ms ease;
+  }
+}
+.btn:focus-visible {
+  outline: 3px solid var(--blue-deep);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px var(--yellow);
+}
+
+/* ---------- 2. centralização de CTAs ---------- */
+.pcard__cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.price__cta,
+.header__cta,
+.form__submit,
+.form__direct {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.form__submit,
+.form__direct {
+  width: 100%;
+}
+.stickybar {
+  display: none;
+}
+.stickybar .btn {
+  display: flex;
+  width: 100%;
+  max-width: 560px;
+  margin-inline: auto;
+}
+@media (max-width: 799px) {
+  .stickybar {
+    display: block;
+  }
+}
+/* CTAs soltos dentro de blocos centralizados */
+.center > .btn,
+.center .btn,
+.final__copy .btn,
+.scene__cta .btn {
+  margin-inline: auto;
+}
+.social .wrap.center,
+.steps .center,
+.store .center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+@media (max-width: 720px) {
+  /* mobile: CTAs de corpo ocupam a largura com teto consistente e ficam centralizados */
+  .section .btn:not(.btn--ghost),
+  .section .btn--ghost {
+    width: 100%;
+    max-width: 420px;
+    margin-inline: auto;
+  }
+  .calc .btn,
+  .store .btn,
+  .founder .btn,
+  .signup .btn {
+    display: flex;
+  }
+  .scene .btn {
+    max-width: 420px;
+  }
+}
+
+/* ---------- 3. ritmo vertical (só seções normais, não as pinned) ---------- */
+.section {
+  padding-block: var(--sec-pad);
+}
+.section .h2 {
+  margin-block: 0;
+}
+.section .h2 + .sub,
+.section .h2 + p {
+  margin-top: 10px;
+}
+.section .eyebrow + .h2 {
+  margin-top: 10px;
+}
+.social .reels {
+  margin-top: clamp(24px, 4vw, 36px);
+  margin-bottom: clamp(24px, 4vw, 32px);
+}
+.social .marquee {
+  margin-bottom: clamp(28px, 5vw, 44px);
+}
+.calc .fine {
+  margin: 8px 0 18px;
+}
+.steps .center {
+  margin-top: clamp(24px, 4vw, 36px);
+}
+.signup .wrap > .sub,
+.faq .sub {
+  margin-bottom: 0;
+}
+.faq .wrap > * + * {
+  margin-top: clamp(16px, 2.5vw, 24px);
+}
+.founder__grid {
+  gap: clamp(28px, 5vw, 56px);
+}
+@media (max-width: 720px) {
+  .section.founder {
+    padding-bottom: calc(var(--sec-pad) - 8px);
+  }
+}
+
+/* ---------- 4. foto bastidores (impressoras 3D) mais à direita ---------- */
+.founder__b {
+  right: 0;
+  left: auto;
+  justify-content: flex-end;
+  translate: 6px 0;
+}
+@media (min-width: 900px) {
+  .founder__b {
+    translate: 36px 0;
+  }
+}
+.founder__shot {
+  display: block;
+  flex: none;
+  width: min(24vw, 110px);
+  aspect-ratio: 9 / 16;
+  border-radius: 12px;
+  border: 3px solid #fff;
+  box-shadow: 0 10px 24px rgb(0 40 120 / 0.3);
+  overflow: hidden;
+  background: #fff;
+}
+.founder__shot img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  object-fit: cover;
+  object-position: 0% 50%;
+  /* zoom ancorado à esquerda: as impressoras (lado esquerdo do frame) vão para o centro/direita do quadro */
+  transform: scale(1.4);
+  transform-origin: 0% 65%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn,
+  .btn .btn__shine {
+    transition: none !important;
+  }
+}
+
+/* CTAs dentro de cenas pinned: nunca encostam nas bordas nem estouram a tela */
+.scene .btn,
+.final .btn,
+.hero .btn {
+  width: auto;
+  max-width: min(calc(100vw - 32px), 460px);
+  align-self: center;
+  box-sizing: border-box;
+}
+.hero__copy .btn {
+  align-self: flex-start;
+}
+@media (max-width: 720px) {
+  .hero__copy .btn {
+    align-self: center;
+  }
+}
+
+/* loja: o brinquedo flutuante de cima cobria o rosto da lojista (lado direito da foto) */
+.store__float.f1 {
+  right: auto;
+  left: 3%;
+  top: 4%;
+}
+.store__float.f2 {
+  left: auto;
+  right: 3%;
+  bottom: 4%;
+}
+
+/* ===================== MOBILE HARDENING (<900px e celular deitado) ===================== */
+@media (max-width: 899px), (orientation: landscape) and (max-height: 500px) {
+  /* CTAs longos nunca estouram: quebram linha em vez de nowrap */
+  html body .btn,
+  html body .btn--big {
+    white-space: normal;
+    min-height: 44px;
+    max-width: 100%;
+  }
+  html body .btn--big {
+    padding-inline: 18px;
+    font-size: clamp(0.88rem, 4.2vw, 1.05rem);
+  }
+  /* alvos de toque >= 44px */
+  .header__logo {
+    min-height: 44px;
+    align-items: center;
+  }
+  html body .gcard .gcard__cta {
+    min-height: 44px;
+  }
+  html body .social .reels-meta .reels-dot {
+    width: 28px;
+    height: 44px;
+  }
+  html body .social .reels-meta .reels-dot::before {
+    margin: 18px auto;
+  }
+  html body .social .reels-meta {
+    min-height: 44px;
+  }
+  html body a.link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+  html body .footer a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+  /* texto de apoio nunca abaixo de 12px */
+  html body .kit .kitcard .kc__label span,
+  html body .kit .kitcard .kc__lab,
+  html body .kit .kitcard .kc__chips li,
+  html body .kit .kitcard .kc__fine,
+  html body .kit .kitcard .kc__more,
+  html body .gcard .gcard__badge,
+  html body .eyebrow {
+    font-size: 0.75rem;
+  }
+  html body .gcard .gcard__tbl dt {
+    font-size: 0.75rem;
+    text-transform: none;
+    letter-spacing: 0;
+    min-height: 2.4em;
+  }
+  html body .gcard .gcard__ill {
+    font-size: 0.75rem;
+  }
+}
+/* telas baixas (320x568, 360x640): cartão do Kit cabe entre header e barra fixa */
+@media (max-width: 899px) and (max-height: 640px) {
+  html body .kit .kitcard .kc__fine {
+    display: none;
+  }
+}
+
+/* ===================== CELULAR DEITADO (altura <= 500px) =====================
+   As cenas pinned viram estáticas via useStaticScenes (JS). Aqui só o ajuste de layout. */
+@media (orientation: landscape) and (max-height: 500px) {
+  html body .hero.scene--static .hero__text:not(.hero__text--2) {
+    padding: 72px 28px 36px;
+    min-height: 100svh;
+  }
+  html body .hero.scene--static .hero__text--2 {
+    min-height: 100svh;
+    padding: 64px 28px 28px;
+    justify-content: center;
+  }
+  html body .hero.scene--static .hero__split {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+  }
+  html body .hero.scene--static .hero__copy {
+    align-items: flex-start;
+    text-align: left;
+    max-width: 380px;
+  }
+  html body .hero.scene--static .hero__split .hvid {
+    height: min(calc(100svh - 108px), 300px);
+    width: auto;
+    max-width: 46vw;
+  }
+  html body .hero .hero__text--2 h2 {
+    max-width: none;
+  }
+  /* Kit: título + cartão empilhados (sem palco animado) */
+  html body .scene--static.kit .scene__stick {
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    padding: 72px 16px 28px;
+  }
+  html body .scene--static.kit .kit__head {
+    position: relative;
+    top: auto;
+    padding: 0;
+  }
+  html body .scene--static.kit .kit__head h2 {
+    font-size: 1.5rem;
+    max-width: none;
+  }
+  html body .scene--static.kit .kit__head p {
+    display: none;
+  }
+  html body .scene--static.kit .kitstage {
+    display: none;
+  }
+  html body .scene--static.kit .kitcard {
+    position: relative;
+    left: auto;
+    right: auto;
+    top: auto;
+    bottom: auto;
+    translate: none;
+    width: min(100%, 440px);
+    margin: 0;
+  }
+  html body .scene--static.kit .kitcard .kc__fine {
+    display: block;
+  }
+  html body .final.scene--static .scene__stick {
+    min-height: 100svh;
+  }
+}

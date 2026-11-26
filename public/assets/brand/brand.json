@@ -1,0 +1,46 @@
+{
+  "colors": {
+    "primary": "#0067FC",
+    "secondary": "#0050C8",
+    "accent": "#1FAA59",
+    "dark": "#000000",
+    "light": "#EEF4FF",
+    "extra": ["#5C6875", "#DFE6F3", "#CFE0FF", "#FFFFFF", "#168A47", "#C0262D"]
+  },
+  "colorNotes": {
+    "#0067FC": "--blue, fundo do hero, links e botoes brancos com texto azul",
+    "#0050C8": "--blue-dark",
+    "#EEF4FF": "--blue-soft, fundos de secao",
+    "#5C6875": "--muted, texto secundario",
+    "#DFE6F3": "--line, bordas",
+    "#1FAA59": "--wa, botao Enviar e chamar no WhatsApp",
+    "#168A47": "--wa-dark",
+    "#C0262D": "cor de erro/alerta no formulario"
+  },
+  "fonts": [
+    "Bayoma Numerais (display/titulos, nao carregada via webfont na LP)",
+    "Cocogoose Pro (fallback da marca)",
+    "Poppins 300-700 (Google Fonts, fonte efetivamente carregada)",
+    "Trebuchet MS, system-ui, sans-serif"
+  ],
+  "fontStack": "\"Bayoma Numerais\",\"Cocogoose Pro\",Poppins,\"Trebuchet MS\",system-ui,sans-serif",
+  "whatsapp": {
+    "number": "5542988667812",
+    "messageTemplate": "Olá! Quero receber o catálogo de atacado da Clicktoys.\n\nNome: {nome}\nCidade: {cidade}/{uf}\nPerfil: {perfil}\nInteresse: {interesse}\nWhatsApp: {whats}",
+    "url": "https://wa.me/5542988667812?text=<encodeURIComponent(msg)>",
+    "source": "JS inline de https://atacado.clicktoysoficial.com (var WHATSAPP; submit do form #cadastro, abre wa.me apos 400ms; dispara fbq Lead; pixel 2189704205239072)"
+  },
+  "slogans": [
+    "Brinque, invente, crie.",
+    "Que o brinquedo que a criança pede seja também o que a mãe quer dar.",
+    "Brinquedos sensoriais para girar, clicar, dobrar e relaxar, com preço de atacado.",
+    "Feitos em 3D por nós, mais de 50 impressoras em União da Vitória (PR)"
+  ],
+  "guidelines": "Fonte: projeto Claude 'CLICK TOYS - CEO', arquivo briefing-tiktok-kits-precos-2026-11.md. Marca ClickToys, União da Vitória (PR), @clicktoys.oficial, clicktoysoficial.com. Posicionamento: brinquedos sensoriais que viralizam e desenvolvem, feitos em 3D pela própria Click; estimulam concentração, coordenação, encaixe e sequência; ajudam a criança a se acalmar, focar e gastar energia. Pilares: brincar que desenvolve; feito por quem é pai; qualidade que aguenta o dia a dia; do sonho à fábrica. Público: mães de crianças de 4 a 12 anos (a mãe compra, a criança pede, o adulto também usa). Falar: viral, estimula concentração/coordenação, ajuda a se acalmar e gastar energia, feito em 3D na própria Click no Paraná, momento satisfatório (abrir, girar, encaixar, despejar). EVITAR: dizer que trata/cura/substitui terapia; indicar para autismo, TDAH ou diagnóstico; indicar para menores de 3 anos (peças pequenas); prometer prazos ou números não confirmados. Visual da LP: fundo azul #0067FC no hero, botões brancos com texto azul, CTA verde WhatsApp, texto preto, cantos 10px, Poppins.",
+  "files": [
+    "logo-white.webp",
+    "logo-color.webp (CLICKTOYS-AZUL_1, logo azul da loja principal)",
+    "favicon-icon.webp (LOGO-ICON, favicon/apple-touch-icon da loja)",
+    "../products/claude-photo-1.jpg .. claude-photo-4.jpg (fotos reais dos brinquedos, do projeto Claude)"
+  ]
+}

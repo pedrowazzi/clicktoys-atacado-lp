@@ -1,0 +1,194 @@
+{
+ "profile": {
+  "handle": "clicktoys.oficial",
+  "url": "https://www.instagram.com/clicktoys.oficial/",
+  "followers": 3566,
+  "following": 89,
+  "posts": 204,
+  "bio": "Brinque, invente, crie. Brinquedos sensoriais. Frete grátis acima de R$199,90. Kits e presentes. clicktoysoficial.com",
+  "highlights": [
+   "Envio",
+   "Bastidores",
+   "Atacado",
+   "Kits",
+   "Avaliações",
+   "Novidades",
+   "Unboxing",
+   "Dúvidas",
+   "Quem somos"
+  ],
+  "note": "Este é o PERFIL RESERVA; o perfil oficial anterior (+40 mil seguidores) foi derrubado (reel De7UJgUpCOd). Não usar 3,5k como prova de tamanho; usar views dos reels (até 125 mil)."
+ },
+ "presenter": {
+  "name": null,
+  "description": "Homem barbudo, boné NY preto, camiseta preta; aparece em reels de envio/atacado e bastidores de produção 3D. Nome não consta no perfil nem nas legendas.",
+  "frames": [
+   "/assets/ig/man-frame-1.png",
+   "/assets/ig/man-frame-2.png",
+   "/assets/ig/man-frame-3.png"
+  ],
+  "otherPresenter": "Mulher de camiseta branca ClickToys (reel DgBmOaCB-7m, atacado) — frame-atacado-apresentadora.png"
+ },
+ "reels": [
+  {
+   "url": "https://www.instagram.com/reel/De7lpL7JhU9/",
+   "shortcode": "De7lpL7JhU9",
+   "caption": "Pedido de atacado saindo: caixa com 60 Spinner Balls para Minas Gerais, embalado com cuidado.",
+   "views": "3.027",
+   "likes": "38",
+   "topic": "atacado-pedido-real",
+   "presenter": true,
+   "thumb": "/assets/ig/thumb-De7lpL7JhU9.webp"
+  },
+  {
+   "url": "https://www.instagram.com/reel/De7io83JML6/",
+   "shortcode": "De7io83JML6",
+   "caption": "Quer comprar no atacado? Sim, a gente também vende! Chama no direct ou WhatsApp que explicamos como funciona.",
+   "views": "15,1 mil",
+   "likes": "49",
+   "topic": "atacado-convite",
+   "presenter": false,
+   "thumb": "/assets/ig/thumb-De7io83JML6.webp"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgBmOaCB-7m/",
+   "shortcode": "DgBmOaCB-7m",
+   "caption": "A Click Toys liberou o atacado. Lojista: até 50% off do preço do site, pedido a partir de 30 peças ou R$1.000, frete grátis acima de R$2.000, produção própria em 3D no Paraná, lotes limitados.",
+   "views": "338",
+   "likes": "6",
+   "topic": "atacado-oferta",
+   "presenter": false,
+   "thumb": "/assets/ig/thumb-DgBmOaCB-7m.webp"
+  },
+  {
+   "url": "https://www.instagram.com/reel/De7hhyBp3J_/",
+   "shortcode": "De7hhyBp3J_",
+   "caption": "Mais um dia corrido nos envios: pedido saindo e muito brinquedo indo encontrar seu novo dono.",
+   "views": "5.332",
+   "likes": "36",
+   "topic": "envios-estoque",
+   "presenter": true,
+   "thumb": "/assets/ig/thumb-De7hhyBp3J_.webp"
+  },
+  {
+   "url": "https://www.instagram.com/reel/De7SD8wJZxz/",
+   "shortcode": "De7SD8wJZxz",
+   "caption": "Quanto tempo demora? Produtos em estoque, prontos para envio; rastreio em até 24h.",
+   "views": "4.301",
+   "likes": "38",
+   "topic": "envio-rapido-estoque",
+   "presenter": null,
+   "thumb": "/assets/ig/thumb-De7SD8wJZxz.webp"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DevKadcpGA4/",
+   "shortcode": "DevKadcpGA4",
+   "caption": "Preparando tudo para voltar com a produção a todo vapor: novas máquinas e espaço reorganizado.",
+   "views": "6.595",
+   "likes": "6",
+   "topic": "producao-3d",
+   "presenter": false,
+   "thumb": "/assets/ig/thumb-DevKadcpGA4.webp"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DevJA3YJm0g/",
+   "shortcode": "DevJA3YJm0g",
+   "caption": "A produção não para de crescer: tirando novas máquinas da caixa e configurando.",
+   "views": "4.535",
+   "likes": "7",
+   "topic": "producao-3d",
+   "presenter": null,
+   "thumb": "/assets/ig/thumb-DevJA3YJm0g.webp"
+  },
+  {
+   "url": "https://www.instagram.com/reel/De7xGBnpYac/",
+   "shortcode": "De7xGBnpYac",
+   "caption": "Domingão, mas as máquinas continuam a todo vapor (farm 3D).",
+   "views": "3.279",
+   "likes": "57",
+   "topic": "producao-3d",
+   "presenter": null,
+   "thumb": "/assets/ig/thumb-De7xGBnpYac.webp"
+  },
+  {
+   "url": "https://www.instagram.com/reel/De7bDmGJ8zA/",
+   "shortcode": "De7bDmGJ8zA",
+   "caption": "Zen Ball: impossível mexer só uma vez! ASMR.",
+   "views": "125 mil",
+   "likes": "66",
+   "topic": "demo-produto",
+   "presenter": false,
+   "thumb": "/assets/ig/thumb-De7bDmGJ8zA.webp"
+  },
+  {
+   "url": "https://www.instagram.com/reel/De7X-MTJX8P/",
+   "shortcode": "De7X-MTJX8P",
+   "caption": "Muito mais que brinquedos virais: cada textura proporciona uma experiência diferente (kit sensorial).",
+   "views": "72,6 mil",
+   "likes": "102",
+   "topic": "demo-kit",
+   "presenter": null,
+   "thumb": "/assets/ig/thumb-De7X-MTJX8P.webp"
+  },
+  {
+   "url": "https://www.instagram.com/reel/De7dYZsJyDs/",
+   "shortcode": "De7dYZsJyDs",
+   "caption": "Barulhinho satisfatório da Estrela 10 Pontas verde.",
+   "views": "43,6 mil",
+   "likes": "60",
+   "topic": "demo-produto",
+   "presenter": null,
+   "thumb": "/assets/ig/thumb-De7dYZsJyDs.webp"
+  },
+  {
+   "url": "https://www.instagram.com/reel/De7boocJecN/",
+   "shortcode": "De7boocJecN",
+   "caption": "Mimosa articulada: um show de sons e sensações.",
+   "views": "42,3 mil",
+   "likes": "64",
+   "topic": "demo-produto",
+   "presenter": null,
+   "thumb": "/assets/ig/thumb-De7boocJecN.webp"
+  },
+  {
+   "url": "https://www.instagram.com/reel/De7PI_JpsE_/",
+   "shortcode": "De7PI_JpsE_",
+   "caption": "EU QUEBREI O POLVO GIRATÓRIO! Produto legal, falta ajustar resistência antes de lançar.",
+   "views": "40,1 mil",
+   "likes": "75",
+   "topic": "bastidores-produto",
+   "presenter": null,
+   "thumb": "/assets/ig/thumb-De7PI_JpsE_.webp"
+  },
+  {
+   "url": "https://www.instagram.com/reel/De7cFHQpWAe/",
+   "shortcode": "De7cFHQpWAe",
+   "caption": "Um dos maiores sucessos da ClickToys: a Esfera de Engrenagem.",
+   "views": "39,3 mil",
+   "likes": "73",
+   "topic": "demo-produto",
+   "presenter": false,
+   "thumb": "/assets/ig/thumb-De7cFHQpWAe.webp"
+  },
+  {
+   "url": "https://www.instagram.com/reel/De7VT76JZi4/",
+   "shortcode": "De7VT76JZi4",
+   "caption": "Os brinquedos 3D mais viralizados da internet estão aqui na ClickToys.",
+   "views": "30,2 mil",
+   "likes": "42",
+   "topic": "demo-produto",
+   "presenter": null,
+   "thumb": "/assets/ig/thumb-De7VT76JZi4.webp"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DfNyKorpBuG/",
+   "shortcode": "DfNyKorpBuG",
+   "caption": "O kit mais vendido: Kit Top 4 em promoção, 4 sensoriais que mais saem numa caixa.",
+   "views": "3.085",
+   "likes": "21",
+   "topic": "kit-top4",
+   "presenter": null,
+   "thumb": "/assets/ig/thumb-DfNyKorpBuG.webp"
+  }
+ ]
+}

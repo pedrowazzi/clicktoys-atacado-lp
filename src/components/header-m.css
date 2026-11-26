@@ -1,0 +1,23 @@
+﻿/* Header mobile (<900px): logo centralizado, menor e mais compacto. Desktop nÃ£o Ã© tocado. */
+@media (max-width: 799px) {
+  .header {
+    height: 52px;
+    padding: 0 var(--gut);
+    justify-content: center;
+  }
+  .header__logo {
+    gap: 6px;
+  }
+  .header__logo img {
+    width: 90px;
+    height: auto;
+  }
+  .header__logo span {
+    font-size: 0.6rem;
+    opacity: 0.75;
+  }
+  .header__cta {
+    display: none !important;
+  }
+}
+

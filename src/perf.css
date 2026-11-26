@@ -1,0 +1,25 @@
+/* Ajustes de desempenho para celular/touch (carregado por último). Sem blur de fundo: backdrop-filter força
+   re-raster do que está atrás a cada frame de scroll; os fundos já são ~90% opacos, então o visual quase não muda. */
+@media (max-width: 899px), (pointer: coarse) {
+  .eyebrow,
+  .chips li,
+  .header.is-solid,
+  .founder__tag,
+  .stickybar,
+  .leadm {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+  .header.is-solid {
+    background: rgb(0 80 200 / 0.97);
+  }
+  .stickybar {
+    background: rgb(255 255 255 / 0.98);
+  }
+  .chips li {
+    background: rgb(255 255 255 / 0.24);
+  }
+  .leadm {
+    background: rgb(0 28 84 / 0.82);
+  }
+}

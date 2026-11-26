@@ -1,0 +1,98 @@
+﻿[
+    {
+        "handle":  "kit-sensorial-4-em-1",
+        "title":  "Kit Sensorial 4 em 1",
+        "image":  "/assets/products/kit-sensorial-4-em-1.webp",
+        "price":  "89.90"
+    },
+    {
+        "handle":  "profissionalbox-5-itens",
+        "title":  "Profissionalbox - 5 itens",
+        "image":  "/assets/products/profissionalbox-5-itens.webp",
+        "price":  "289.90"
+    },
+    {
+        "handle":  "zenflower-brinquedo-sensorial",
+        "title":  "Zenflower - Brinquedo Sensorial",
+        "image":  "/assets/products/zenflower-brinquedo-sensorial.webp",
+        "price":  "89.90"
+    },
+    {
+        "handle":  "plastico-bolha-infinito",
+        "title":  "Plastico bolha infinito - Objetos Sensoriais",
+        "image":  "/assets/products/plastico-bolha-infinito.webp",
+        "price":  "69.90"
+    },
+    {
+        "handle":  "cubo-infinito",
+        "title":  "Cubo Infinito",
+        "image":  "/assets/products/cubo-infinito.webp",
+        "price":  "69.90"
+    },
+    {
+        "handle":  "estrela-feliz-estrela-sensorial",
+        "title":  "Estrela Feliz - Estrela Sensorial",
+        "image":  "/assets/products/estrela-feliz-estrela-sensorial.webp",
+        "price":  "69.90"
+    },
+    {
+        "handle":  "tubraozen-tubarao-sensorial",
+        "title":  "Tubazen - Tubarão Sensorial",
+        "image":  "/assets/products/tubraozen-tubarao-sensorial.png",
+        "price":  "69.90"
+    },
+    {
+        "handle":  "polvo-articulado-oceano",
+        "title":  "Polvozen - Polvo Articulado",
+        "image":  "/assets/products/polvo-articulado-oceano.png",
+        "price":  "69.90"
+    },
+    {
+        "handle":  "kit-top-4-sensoriais-mais-desejados",
+        "title":  "Kit Top 4 Sensoriais Mais Desejados",
+        "image":  "/assets/products/kit-top-4-sensoriais-mais-desejados.webp",
+        "price":  "159.90"
+    },
+    {
+        "handle":  "kit-mega-hype-6-brinquedos-virais-em-uma-caixa",
+        "title":  "Kit Mega Hype — 6 Brinquedos Virais em Uma Caixa",
+        "image":  "/assets/products/kit-mega-hype-6-brinquedos-virais-em-uma-caixa.webp",
+        "price":  "279.90"
+    },
+    {
+        "handle":  "dragao-sensorial-articulado-40-cm-calma-3d-toque-movimento-e-diversao",
+        "title":  "Dragãozen - Dragão Sensorial",
+        "image":  "/assets/products/dragao-sensorial-articulado-40-cm-calma-3d-toque-movimento-e-diversao.webp",
+        "price":  "109.90"
+    },
+    {
+        "handle":  "arraiazen-arraia-sensorial",
+        "title":  "Arraiazen - Arraia Sensorial",
+        "image":  "/assets/products/arraiazen-arraia-sensorial.webp",
+        "price":  "59.90"
+    },
+    {
+        "handle":  "cobrazen-cobra-sensorial",
+        "title":  "Cobrazen - Cobra sensorial",
+        "image":  "/assets/products/cobrazen-cobra-sensorial.webp",
+        "price":  "59.90"
+    },
+    {
+        "handle":  "zenball-bola-sensorial",
+        "title":  "Zenball - Bola sensorial",
+        "image":  "/assets/products/zenball-bola-sensorial.webp",
+        "price":  "59.90"
+    },
+    {
+        "handle":  "girazen-bola-giratoria-sensorial",
+        "title":  "Girazen - Bola Giratória Sensorial",
+        "image":  "/assets/products/girazen-bola-giratoria-sensorial.webp",
+        "price":  "69.90"
+    },
+    {
+        "handle":  "dreambox-10-itens",
+        "title":  "Dreambox - 10 itens",
+        "image":  "/assets/products/dreambox-10-itens.webp",
+        "price":  "599.00"
+    }
+]

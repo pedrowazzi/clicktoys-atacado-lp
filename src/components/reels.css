@@ -1,0 +1,214 @@
+/* ===== Prova social: trilho de reels ===== */
+/* Seletores com .social para vencer styles.css / polish.css sem editá-los. */
+
+.social .reels-wrap {
+  position: relative;
+}
+.social .reels-stage {
+  position: relative;
+}
+
+/* trilho nativo: arrastar/rolar horizontal, snap por card, sem barra visível */
+.social .reels {
+  --reels-pad: 16px;
+  position: relative;
+  display: flex;
+  gap: 14px;
+  padding: 28px var(--reels-pad) 24px;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: var(--reels-pad);
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-x pan-y;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  outline-offset: 4px;
+}
+.social .reels::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+.social .reels:focus-visible {
+  outline: 3px solid var(--blue-deep);
+  border-radius: 18px;
+}
+@media (min-width: 1200px) {
+  .social .reels {
+    --reels-pad: max(16px, calc((100vw - 1160px) / 2 + 16px));
+  }
+}
+
+/* card: ~78vw (máx. 300px) no celular; 280px no desktop. Sobra um pedaço do próximo. */
+.social .reel {
+  flex: 0 0 min(78vw, 300px);
+  scroll-snap-align: start;
+  aspect-ratio: 9 / 16;
+  touch-action: pan-x pan-y;
+}
+@media (min-width: 721px) {
+  .social .reel {
+    flex-basis: 280px;
+  }
+}
+
+/* poster é a superfície de toque enquanto o vídeo não foi ativado */
+.social .reel__poster {
+  touch-action: pan-x pan-y;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.social .reel__poster img {
+  pointer-events: none;
+  -webkit-user-drag: none;
+}
+
+/* depois de ativado: iframe + "×" para voltar ao poster */
+.social .reel__close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 2;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: rgb(0 0 0 / 0.7);
+  color: #fff;
+  font-family: inherit;
+  font-size: 1.3rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.social .reel__close:hover {
+  background: rgb(0 0 0 / 0.9);
+}
+.social .reel__close:focus-visible {
+  outline: 3px solid var(--yellow);
+  outline-offset: 2px;
+}
+
+/* escudo transparente sobre o iframe: roda do mouse nunca é engolida; 1 clique libera o vídeo, mouseleave recoloca */
+.social .reel__shield {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  cursor: pointer;
+}
+
+/* setas (desktop) */
+.social .reels-nav {
+  display: none;
+  position: absolute;
+  top: 50%;
+  z-index: 3;
+  translate: 0 -50%;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  place-items: center;
+  background: #fff;
+  color: var(--blue-deep);
+  box-shadow: 0 8px 22px rgb(0 40 120 / 0.22);
+  font: 700 1.7rem/1 system-ui, sans-serif;
+  cursor: pointer;
+  transition: background 0.2s, opacity 0.2s;
+}
+.social .reels-nav--prev {
+  left: 14px;
+}
+.social .reels-nav--next {
+  right: 14px;
+}
+.social .reels-nav:not(:disabled):hover {
+  background: var(--yellow);
+}
+.social .reels-nav:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.social .reels-nav:focus-visible {
+  outline: 3px solid var(--blue-deep);
+  outline-offset: 2px;
+}
+@media (min-width: 900px) {
+  .social .reels-nav {
+    display: grid;
+  }
+}
+
+/* progresso: dots sincronizados com o scroll + dica no celular */
+.social .reels-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 4px 14px;
+  padding-inline: 16px;
+  min-height: 28px;
+}
+.social .reels-dots {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+.social .reels-dot {
+  width: 24px;
+  height: 20px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.social .reels-dot::before {
+  content: "";
+  display: block;
+  width: 8px;
+  height: 8px;
+  margin: 6px auto;
+  border-radius: 99px;
+  background: rgb(0 40 120 / 0.25);
+  transition: width 0.25s, background 0.25s;
+}
+.social .reels-dot.is-active::before {
+  width: 22px;
+  background: var(--blue);
+}
+.social .reels-dot:focus-visible {
+  outline: 2px solid var(--blue-deep);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+.social .reels-hint {
+  margin: 0;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--blue-deep);
+  white-space: nowrap;
+  transition: opacity 0.6s ease;
+}
+.social .reels-wrap.is-moved .reels-hint {
+  opacity: 0;
+}
+@media (min-width: 721px) {
+  .social .reels-hint {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .social .reels {
+    scroll-behavior: auto;
+  }
+  .social .reels-hint,
+  .social .reels-dot::before,
+  .social .reels-nav {
+    transition: none;
+  }
+}

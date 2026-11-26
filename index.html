@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>ClickToys Atacado | Brinquedos sensoriais para revenda</title>
+    <meta name="description" content="ClickToys Atacado: brinquedos sensoriais (fidgets) feitos em 3D direto da fábrica, para lojistas e revendedores. Pedido mínimo de 30 peças ou R$ 1.000 e margem de 48% a 63%." />
+    <meta name="theme-color" content="#0067FC" />
+    <link rel="canonical" href="https://atacado.clicktoysoficial.com/" />
+
+    <link rel="icon" href="/assets/brand/favicon-icon.webp" type="image/webp" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="ClickToys Atacado" />
+    <meta property="og:url" content="https://atacado.clicktoysoficial.com" />
+    <meta property="og:title" content="ClickToys Atacado | Brinquedos sensoriais para revenda" />
+    <meta property="og:description" content="Fidgets feitos em 3D direto da fábrica, com preço de atacado e margem de 48% a 63% na sua prateleira. Peça o catálogo no WhatsApp." />
+    <meta property="og:image" content="https://atacado.clicktoysoficial.com/og-image.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="ClickToys Atacado: brinquedo que se vende sozinho, até 63% de margem" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ClickToys Atacado | Brinquedos sensoriais para revenda" />
+    <meta name="twitter:description" content="Fidgets feitos em 3D direto da fábrica, com preço de atacado e margem de 48% a 63% na sua prateleira." />
+    <meta name="twitter:image" content="https://atacado.clicktoysoficial.com/og-image.jpg" />
+
+    <!-- Casca do hero: altura do palco "pinned" igual à do React (mobile 330vh / desktop 230vh) -->
+    <style>
+      #topo[data-shell]{height:330vh}
+      @media (min-width:900px){#topo[data-shell]{height:230vh}}
+      /* celular deitado / movimento reduzido: o React monta o hero estático (scene--static); a casca imita */
+      @media (orientation:landscape) and (max-height:500px),(prefers-reduced-motion:reduce){
+        #topo[data-shell]{height:auto}
+        #topo[data-shell] .scene__stick{position:relative;height:auto;min-height:100svh}
+        #topo[data-shell] .hero__text{position:relative;inset:auto;min-height:100svh}
+      }
+      @media (orientation:landscape) and (max-height:500px){#topo[data-shell] .hero__text{padding:72px 28px 36px}}
+    </style>
+
+    <!-- Brinquedos do hero (LCP mobile): já pedidos no HTML, antes do JS montar a cena -->
+    <link rel="preload" as="image" imagesrcset="/assets/opt/toy-gear-sphere-384.webp 384w, /assets/opt/toy-gear-sphere.webp 640w" imagesizes="(max-width: 720px) 150px, 640px" media="(max-width: 720px)" />
+    <link rel="preload" as="image" imagesrcset="/assets/opt/toy-star10-384.webp 384w, /assets/opt/toy-star10.webp 640w" imagesizes="(max-width: 720px) 150px, 640px" media="(max-width: 720px)" />
+    <link rel="preload" as="image" imagesrcset="/assets/opt/toy-star-sensory-384.webp 384w, /assets/opt/toy-star-sensory.webp 640w" imagesizes="(max-width: 720px) 150px, 640px" media="(max-width: 720px)" />
+    <link rel="preload" as="image" imagesrcset="/assets/opt/toy-trex-384.webp 384w, /assets/opt/toy-trex.webp 640w" imagesizes="(max-width: 720px) 150px, 640px" media="(max-width: 720px)" />
+    <link rel="preload" as="image" imagesrcset="/assets/opt/toy-dragon-egg-384.webp 384w, /assets/opt/toy-dragon-egg.webp 640w" imagesizes="(max-width: 720px) 150px, 640px" media="(max-width: 720px)" />
+
+    <!-- Fonte Poppins self-hosted (subset latin, ~8 KB por peso): sem DNS/TLS/CSS de terceiros no caminho crítico -->
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/poppins-400.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/poppins-600.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/poppins-700.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/poppins-800.woff2" crossorigin />
+    <style>
+      @font-face{font-family:Poppins;font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/poppins-400.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+      @font-face{font-family:Poppins;font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/poppins-500.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+      @font-face{font-family:Poppins;font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/poppins-600.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+      @font-face{font-family:Poppins;font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/poppins-700.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+      @font-face{font-family:Poppins;font-style:normal;font-weight:800;font-display:swap;src:url(/assets/fonts/poppins-800.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+    </style>
+
+    <!-- Meta Pixel: a fila fbq existe desde já (PageView/Lead nunca se perdem); o fbevents.js só baixa
+         na 1ª interação ou ~3,5s após o load, fora do caminho crítico. -->
+    <script>
+      !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];}(window,document);
+      fbq('init','2189704205239072');fbq('track','PageView');
+      (function(){
+        var done=false,evs=['pointerdown','touchstart','keydown','scroll'];
+        function load(){
+          if(done)return;done=true;
+          evs.forEach(function(e){window.removeEventListener(e,load)});
+          var t=document.createElement('script');t.async=true;t.src='https://connect.facebook.net/en_US/fbevents.js';
+          document.head.appendChild(t);
+        }
+        evs.forEach(function(e){window.addEventListener(e,load,{passive:true,once:true})});
+        window.addEventListener('load',function(){setTimeout(load,3500)});
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"><!--hero-shell--></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
