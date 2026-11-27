@@ -567,7 +567,7 @@ export default function LeadModal() {
               <div className={`lead__unlock ${unlocked ? "is-on" : ""}`} style={{ ["--p" as string]: `${pct}%` }}>
                 <span aria-hidden="true">{unlocked || step === 5 ? "🔓" : "🔒"}</span> Tabela de atacado + catálogo com fotos
               </div>
-              <p className="lead__trust">Pedido mínimo 30 peças ou R$ 1.000 · Frete grátis acima de R$ 2.000 · Atendimento direto no WhatsApp</p>
+              <p className="lead__trust">Pedido mínimo 30 peças · Frete grátis acima de R$ 2.000 · Atendimento direto no WhatsApp</p>
             </footer>
           </motion.div>
         </motion.div>

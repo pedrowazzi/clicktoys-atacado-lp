@@ -95,7 +95,7 @@ export function PriceScene() {
   const ref = useRef<HTMLElement>(null);
   const inView = useInView(ref, { once: true, margin: "0px 0px -30% 0px" });
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end start"] });
-  // progresso do preço: TEMPO (não scroll). 0 = "compra 22,90", 1 = "vende 59,90"
+  // progresso do preço: TEMPO (não scroll). 0 = "compra 22,90", 1 = "vende 39,90"
   const prog = useMotionValue(reduced ? 1 : 0);
   const [done, setDone] = useState(reduced);
 
@@ -105,7 +105,7 @@ export function PriceScene() {
     return () => c.stop();
   }, [inView, reduced, prog]);
 
-  const money = useTransform(prog, [0, 1], [22.9, 59.9]);
+  const money = useTransform(prog, [0, 1], [22.9, 39.9]);
   const priceRef = useTextRef<HTMLSpanElement>(money, (v) => num(v));
   const profit = useTransform(money, (v) => v - 22.9);
   const profitRef = useTextRef<HTMLSpanElement>(profit, (v) => brl(v));
@@ -409,7 +409,7 @@ function KitInner() {
         <Rise at={0.67} className="kc__prices">
           <div className="kc__col">
             <span className="kc__lab">{COPY.kit.buy}</span>
-            <strong className="kc__val">{brl(79.9)}</strong>
+            <strong className="kc__val">{brl(74.9)}</strong>
           </div>
           <div className="kc__link" aria-hidden="true">
             <motion.i style={{ scaleX: link }} />
@@ -425,7 +425,7 @@ function KitInner() {
         </Rise>
         <Rise at={0.7} className="kc__profit">
           <span className="kc__profit-t">
-            Lucro a partir de <strong>{brl(159.9 - 79.9)}</strong> por kit
+            Lucro a partir de <strong>{brl(159.9 - 74.9)}</strong> por kit
           </span>
           <span className="kc__pill">{COPY.kit.margin}</span>
         </Rise>
