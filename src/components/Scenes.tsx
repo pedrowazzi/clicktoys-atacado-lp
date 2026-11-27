@@ -437,7 +437,7 @@ function KitInner() {
           </ul>
         </Rise>
         <Rise at={0.76}>
-          <p className="kc__fine">Conta como 4 peças no pedido mínimo · Peças avulsas a partir de {brl(22.9)}</p>
+          <p className="kc__fine">Entra no seu pedido mínimo de R$ 1.000 · Peças avulsas a partir de {brl(22.9)}</p>
         </Rise>
         <Rise at={0.79} className="kc__cta">
           <CtaBtn>{COPY.kit.cta}</CtaBtn>

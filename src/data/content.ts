@@ -61,7 +61,7 @@ export const COPY = {
     sub: "Feitos em 3D pela própria ClickToys, direto da nossa fábrica: preço de atacado sem intermediário. Brinquedos que viralizam em vídeo e saem do balcão por impulso.",
     cta: "Quero o catálogo de atacado no WhatsApp",
     micro: "Sem compromisso. Você recebe a tabela completa no WhatsApp.",
-    chips: ["Mínimo 30 peças", "Frete grátis acima de R$ 2.000", "Margem 43–55%"],
+    chips: ["Mínimo R$ 1.000", "Frete grátis acima de R$ 2.000", "Margem 43–55%"],
     scroll: "Role para ver a mágica",
   },
   price: {
@@ -74,7 +74,7 @@ export const COPY = {
   },
   kit: {
     title: "Kit Top 4: os 4 campeões numa caixa só",
-    sub: "Esfera de engrenagem, estrela 10 pontas, estrela sensorial e ovo do dragão. Conta como 4 peças no seu pedido mínimo.",
+    sub: "Esfera de engrenagem, estrela 10 pontas, estrela sensorial e ovo do dragão. Entra no seu pedido mínimo de R$ 1.000.",
     buy: "Você paga",
     sell: "Revende por",
     margin: "53% de margem",
@@ -131,7 +131,7 @@ export const COPY = {
     items: [
       { t: "Faça o cadastro", d: "Preencha o formulário em menos de 1 minuto." },
       { t: "Receba o catálogo", d: "Você é direcionado ao WhatsApp e recebe a tabela completa de preços." },
-      { t: "Faça seu pedido", d: "Mínimo de 30 peças. Frete grátis acima de R$ 2.000." },
+      { t: "Faça seu pedido", d: "Pedido mínimo de R$ 1.000. Frete grátis acima de R$ 2.000." },
     ],
     cta: "Começar agora",
   },
@@ -146,7 +146,7 @@ export const COPY = {
   faq: {
     title: "Perguntas frequentes",
     items: [
-      { q: "Qual é o pedido mínimo?", a: "30 peças. O Kit Top 4 conta como 4 peças." },
+      { q: "Qual é o pedido mínimo?", a: "R$ 1.000 em compras, combinando os itens como quiser (Kit Top 4 e peças avulsas)." },
       { q: "Quanto custa o atacado?", a: "Kit Top 4 a R$ 74,90 por kit fechado e peças avulsas a partir de R$ 22,90 por unidade. Os preços de cada item estão na seção de produtos desta página, e o catálogo completo chega no seu WhatsApp." },
       { q: "Como funciona o frete?", a: "Frete grátis em pedidos acima de R$ 2.000. Abaixo disso, o valor do frete é informado no atendimento pelo WhatsApp." },
       { q: "Como recebo o catálogo?", a: "Depois do cadastro, você é direcionado ao nosso WhatsApp e recebe o catálogo com a tabela de preços completa." },
