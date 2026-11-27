@@ -22,12 +22,12 @@ export type Product = {
   kit?: boolean;
 };
 
-const AV = 25.9;
+const AV = 22.9;
 const m = (rev: number, cost = AV) => Math.round(((rev - cost) / rev) * 100);
 
 export const PRODUCTS: Product[] = [
   { id: "kit", name: "Kit Top 4", keywords: ["kit top 4"], atacado: 79.9, revenda: 159.9, margem: 50, kit: true },
-  { id: "gear-sphere", name: "Esfera de engrenagem", keywords: ["engrenagem"], atacado: AV, revenda: 69.9, margem: m(69.9) },
+  { id: "gear-sphere", name: "Esfera de engrenagem", keywords: ["engrenagem"], atacado: AV, revenda: 49.9, margem: m(49.9) },
   { id: "star10", name: "Estrela 10 pontas", keywords: ["10 pontas", "estrela 10"], atacado: AV, revenda: 49.9, margem: m(49.9) },
   { id: "star-sensory", name: "Estrela sensorial", keywords: ["estrela feliz", "estrela sensorial"], atacado: AV, revenda: 49.9, margem: m(49.9) },
   { id: "dragon-egg", name: "Ovo do dragão articulado", keywords: ["ovo"], atacado: AV, revenda: 49.9, margem: m(49.9) },
@@ -36,8 +36,8 @@ export const PRODUCTS: Product[] = [
   { id: "infinity-cube", name: "Cubo infinito", keywords: ["cubo infinito"], atacado: AV, revenda: 49.9, margem: m(49.9) },
   { id: "origami-cube", name: "Cubo origami", keywords: ["origami"], atacado: AV, revenda: 49.9, margem: m(49.9) },
   { id: "crazy-cube", name: "Cubo maluco", keywords: ["maluco"], atacado: AV, revenda: 49.9, margem: m(49.9) },
-  { id: "spinner-ball", name: "Spinner ball", keywords: ["spinner"], atacado: AV, revenda: 69.9, margem: m(69.9) },
-  { id: "magic-wand", name: "Varinha mágica giratória", keywords: ["varinha"], atacado: AV, revenda: 69.9, margem: m(69.9) },
+  { id: "spinner-ball", name: "Spinner ball", keywords: ["spinner"], atacado: AV, revenda: 49.9, margem: m(49.9) },
+  { id: "magic-wand", name: "Varinha mágica giratória", keywords: ["varinha"], atacado: AV, revenda: 49.9, margem: m(49.9) },
   { id: "dragon", name: "Dragão articulado", keywords: ["dragão", "dragao"], atacado: 49.9, revenda: 109.9, margem: 55 },
 ];
 
@@ -57,15 +57,15 @@ export const COPY = {
   hero: {
     eyebrow: "Atacado de fidgets para lojistas",
     title: "Brinquedo que se vende sozinho.",
-    titleAccent: "Até 63% de margem na sua prateleira.",
+    titleAccent: "Até 62% de margem na sua prateleira.",
     sub: "Feitos em 3D pela própria ClickToys, direto da nossa fábrica: preço de atacado sem intermediário. Brinquedos que viralizam em vídeo e saem do balcão por impulso.",
     cta: "Quero o catálogo de atacado no WhatsApp",
     micro: "Sem compromisso. Você recebe a tabela completa no WhatsApp.",
-    chips: ["Mínimo 30 peças ou R$ 1.000", "Frete grátis acima de R$ 2.000", "Margem 48–63%"],
+    chips: ["Mínimo 30 peças ou R$ 1.000", "Frete grátis acima de R$ 2.000", "Margem 50–62%"],
     scroll: "Role para ver a mágica",
   },
   price: {
-    title: "Compre por R$ 25,90, venda por até R$ 69,90",
+    title: "Compre por R$ 22,90, venda por até R$ 59,90",
     sub: "A conta fecha no primeiro giro de prateleira.",
     buy: "Você compra por",
     sell: "Você vende por até",
@@ -147,7 +147,7 @@ export const COPY = {
     title: "Perguntas frequentes",
     items: [
       { q: "Qual é o pedido mínimo?", a: "30 peças ou R$ 1.000 em compras. O Kit Top 4 conta como 4 peças." },
-      { q: "Quanto custa o atacado?", a: "Kit Top 4 a R$ 79,90 por kit fechado e peças avulsas a partir de R$ 25,90 por unidade. Os preços de cada item estão na seção de produtos desta página, e o catálogo completo chega no seu WhatsApp." },
+      { q: "Quanto custa o atacado?", a: "Kit Top 4 a R$ 79,90 por kit fechado e peças avulsas a partir de R$ 22,90 por unidade. Os preços de cada item estão na seção de produtos desta página, e o catálogo completo chega no seu WhatsApp." },
       { q: "Como funciona o frete?", a: "Frete grátis em pedidos acima de R$ 2.000. Abaixo disso, o valor do frete é informado no atendimento pelo WhatsApp." },
       { q: "Como recebo o catálogo?", a: "Depois do cadastro, você é direcionado ao nosso WhatsApp e recebe o catálogo com a tabela de preços completa." },
       { q: "Qual o prazo de envio?", a: "O prazo depende do seu endereço e do volume do pedido. Confirme com nosso time no WhatsApp." },
@@ -170,4 +170,4 @@ export const PERFIS = ["Lojista (loja física)", "Loja online / marketplace", "R
 export const INTERESSES = ["Kit Top 4", "Itens soltos", "Os dois"];
 export const UFS = ["AC","AL","AP","AM","BA","CE","DF","ES","GO","MA","MT","MS","MG","PA","PB","PR","PE","PI","RJ","RN","RS","RO","RR","SC","SP","SE","TO"];
 
-export const MARQUEE_FALLBACK = ["Brinquedos sensoriais", "Fidgets que viralizam", "Atacado para lojistas", "Margem de 48% a 63%", "Kit Top 4"];
+export const MARQUEE_FALLBACK = ["Brinquedos sensoriais", "Fidgets que viralizam", "Atacado para lojistas", "Margem de 50% a 62%", "Kit Top 4"];

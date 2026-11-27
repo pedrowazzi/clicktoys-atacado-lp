@@ -95,7 +95,7 @@ export function PriceScene() {
   const ref = useRef<HTMLElement>(null);
   const inView = useInView(ref, { once: true, margin: "0px 0px -30% 0px" });
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end start"] });
-  // progresso do preço: TEMPO (não scroll). 0 = "compra 25,90", 1 = "vende 69,90"
+  // progresso do preço: TEMPO (não scroll). 0 = "compra 22,90", 1 = "vende 59,90"
   const prog = useMotionValue(reduced ? 1 : 0);
   const [done, setDone] = useState(reduced);
 
@@ -105,9 +105,9 @@ export function PriceScene() {
     return () => c.stop();
   }, [inView, reduced, prog]);
 
-  const money = useTransform(prog, [0, 1], [25.9, 69.9]);
+  const money = useTransform(prog, [0, 1], [22.9, 59.9]);
   const priceRef = useTextRef<HTMLSpanElement>(money, (v) => num(v));
-  const profit = useTransform(money, (v) => v - 25.9);
+  const profit = useTransform(money, (v) => v - 22.9);
   const profitRef = useTextRef<HTMLSpanElement>(profit, (v) => brl(v));
   // "Você compra por" fica até a barra quase encher; "Você vende por" entra no final
   const labelBuy = useTransform(prog, [0.88, 0.98], [1, 0]);
@@ -137,7 +137,7 @@ export function PriceScene() {
           </div>
           <div className="tag__price">
             <small>R$</small>
-            <span ref={priceRef}>25,90</span>
+            <span ref={priceRef}>22,90</span>
           </div>
           <div className="tag__meter">
             <motion.i style={{ scaleX: prog }} />
@@ -437,7 +437,7 @@ function KitInner() {
           </ul>
         </Rise>
         <Rise at={0.76}>
-          <p className="kc__fine">Conta como 4 peças no pedido mínimo · Peças avulsas a partir de {brl(25.9)}</p>
+          <p className="kc__fine">Conta como 4 peças no pedido mínimo · Peças avulsas a partir de {brl(22.9)}</p>
         </Rise>
         <Rise at={0.79} className="kc__cta">
           <CtaBtn>{COPY.kit.cta}</CtaBtn>
